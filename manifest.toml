@@ -7,7 +7,7 @@ name = "Zwave-JS-UI"
 description.en = "Full featured Z-Wave Control Panel and MQTT Gateway integrated with domoticz"
 description.fr = "Panneau de controle Z-Wave et MQTT intégré avec Domoticz"
 
-version = "11.28.0~ynh1"
+version = "11.28.1~ynh1"
 
 maintainers = ["Krakinou"]
 
@@ -50,8 +50,8 @@ ram.runtime = "150M"
 [resources]
 
     [resources.sources.main]
-    url = "https://github.com/zwave-js/zwave-js-ui/archive/refs/tags/v11.28.0.tar.gz"
-    sha256 = "e0ea5267c6109dd63a2d43e3fa34543096d2965f018c5806d24a30932caf44f9"
+    url = "https://github.com/zwave-js/zwave-js-ui/archive/refs/tags/v11.28.1.tar.gz"
+    sha256 = "62cc4fafdc013226a1cccd71417c6b9c69043eb3ea2d97d368e9245e590f7f3d"
     in_subdir = true
 
     autoupdate.strategy = "latest_github_release"
